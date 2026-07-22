@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions
+    url: https://github.com/Returned-Organisation/Returned/discussions
+    about: Ask questions or start a general conversation
+  - name: Returned Documentation
+    url: https://returned-docs.readthedocs.io/
+    about: Modding docs for Returned
+  - name: Roadmap
+    url: https://trello.com/b/9v6ME41J/returned-roadmap
+    about: See planned and in-progress work
